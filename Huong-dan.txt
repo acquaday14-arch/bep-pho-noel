@@ -35,3 +35,10 @@ Tiền, cấp, lượt phục vụ, nhân sự, kho, vườn và bố trí đư�
 - Xưởng quà dùng bột mì và trứng để gói bánh. Có thể tặng bánh hoặc giao cùng cacao đến sân băng. Mỗi ly cacao tồn kho sẽ tự bán kèm khi khách thanh toán. Muốn giao quà hãy nấu và giao trước khi đóng cửa sổ. Nhấn P rồi chọn Sân băng cũng mở được xưởng.
 - Bộ sưu tập ghi nhận lần bán đầu tiên của từng món Noel. Bán đủ tám món để nhận 280 xu. Các hoạt động mùa đông vẫn chơi được qua tháng 12.
 - Sảnh khởi đầu 11 × 11 ô, mở tối đa 13 × 13 ô, cho đặt tới 9 bàn. Bản 1.2 giữ nguyên tọa độ bàn và nội thất hợp lệ đã lưu từ bản 1.1.
+
+## Bếp Phố 2.0 · Xưởng 3D
+
+- U mở phòng thay đồ. Chọn bếp chính, phục vụ, bếp phụ hoặc dọn bàn. Thử màu da, tóc, mũ, đồng phục và kính. Kéo nhân vật để xoay. Bấm Lưu trang phục để áp dụng hoặc Esc để hủy. Bộ đồ gắn với vị trí làm việc, kể cả khi đổi người phụ trách.
+- M mở thực đơn. Nhấn hình có nhãn 3D rồi kéo để xem từng món. Nút Về thực đơn giữ nhóm đang chọn.
+- H ẩn bảng điều khiển để ngắm phố. Cuộn chuột để phóng to, kéo chuột để di chuyển, P đổi toàn cảnh. Nhấn H hoặc Esc để hiện lại giao diện.
+- Bản 2.0 dùng tiếp tiến độ 1.2 trên cùng trình duyệt và địa chỉ. Trình duyệt cần WebGL 2. Người chơi không cần cài Blender.
