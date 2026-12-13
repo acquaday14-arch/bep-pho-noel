@@ -19,26 +19,40 @@ Tiền, cấp, lượt phục vụ, nhân sự, kho, vườn và bố trí đư�
 ## Khu phố và các phím tắt trên PC
 
 - P mở toàn cảnh phố. Bấm nút Dạo phố để chọn điểm đến. Home đưa góc nhìn về giữa. Kéo chuột, cuộn hoặc dùng bốn phím mũi tên.
-- M mở sổ thực đơn. Có 24 món trong 4 nhóm và một thẻ Noel lọc riêng 8 món mùa đông. Học hoặc nâng cấp tiêu hao nguyên liệu một lần. Các lượt bán sau đó không trừ kho. Bấm Mua phần thiếu để tới chợ và xem giá, sau khi mua quay lại bấm Học món hoặc Nâng cấp.
-- C tới Chợ Sớm. Mỗi ngày có một nguyên liệu ưu đãi. Ghé Vườn Hoa hoặc Sữa Tươi để giúp việc và đổi nguyên liệu với hàng xóm mô phỏng.
+- M mở sổ thực đơn. Có 100 món trong 4 nhóm và một thẻ Noel lọc riêng 8 món mùa đông. Học hoặc nâng cấp tiêu hao nguyên liệu một lần. Các lượt bán sau đó không trừ kho. Bấm Tới chợ để tới chợ và xem giá, sau khi mua quay lại bấm Học món hoặc Nâng cấp.
+- C tới Chợ Sớm. Mỗi ngày trong quán có 8 mặt hàng ngẫu nhiên. Ghé Vườn Hoa hoặc Sữa Tươi để giúp việc và đổi nguyên liệu với hàng xóm mô phỏng.
 - G mở trạm giao hàng. Chọn chuyến, trả vốn, chờ hết giờ và quay về nhận tiền. Có thể tắt game trong lúc chờ.
-- T mở việc hằng ngày. Ngày thực làm mới lúc 0 giờ Việt Nam, khác ngày trong game tính theo 6 lượt khách.
+- T mở việc hằng ngày. Ngày thực làm mới lúc 0 giờ Việt Nam, khác ngày trong game tính theo 30 lượt khách.
 - K xem phiếu bếp. Bấm Chi tiết và chọn Ưu tiên cho lượt nấu hoặc giao kế tiếp. Hai đầu bếp xử lý hai đơn song song. N mở nhân viên, B mở bố trí, V mở vườn.
-- R hoặc bấm thẻ ngày để xem doanh thu tại quán và món bán chạy từ khi cập nhật bản này. Các phím 1, 2, 3 điều chỉnh tốc độ.
-- Trong toàn cảnh bấm Mời khách hoặc chọn trong Dạo phố. Người được mời đợi ở cửa khi đầy bàn. Họ dùng bữa xong bạn nhận thêm 30 xu.
+- R hoặc bấm thẻ ngày để xem thu ròng tại quán và món bán chạy từ khi cập nhật bản này. Các phím 1, 2, 3 điều chỉnh tốc độ.
+- Trong toàn cảnh bấm Mời khách hoặc chọn trong Dạo phố. Người được mời đợi ở cửa khi đầy bàn. Họ dùng bữa xong bạn nhận thêm 250 xu.
 
 ## 1.2 · Noel ở New York
 
 - Nhấn F hoặc bấm nút Noel màu đỏ để mở lễ hội. Nhạc hộp nhạc Deck the Halls phát sau lần nhấp hoặc nhấn phím đầu tiên nếu loa đang bật. Trong Phố đèn, có thể tắt riêng nhạc nền và tuyết.
 - Mở quà mỗi ngày theo giờ Việt Nam. Dùng M → Noel, chọn món và mua đủ nguyên liệu rồi học món. Bán một món Noel được một sao. Giao nhanh ba lượt liên tiếp trong dưới 16 giây mỗi lượt cũng được một sao.
 - Treo châu tăng giá bán món lễ hội. Đắp người tuyết giúp tăng danh tiếng sau mỗi sáu khách. Bữa tiệc cho phép nhận đơn ba suất, mở giờ vàng, tăng tốc bếp hoặc hồi sức cả đội. Đơn lấy một món đang bán, hãy giữ món đó trong thực đơn đến khi hoàn tất.
-- Xưởng quà dùng bột mì và trứng để gói bánh. Có thể tặng bánh hoặc giao cùng cacao đến sân băng. Mỗi ly cacao tồn kho sẽ tự bán kèm khi khách thanh toán. Muốn giao quà hãy nấu và giao trước khi đóng cửa sổ. Nhấn P rồi chọn Sân băng cũng mở được xưởng.
-- Bộ sưu tập ghi nhận lần bán đầu tiên của từng món Noel. Bán đủ tám món để nhận 280 xu. Các hoạt động mùa đông vẫn chơi được qua tháng 12.
+- Xưởng quà dùng bột mì và trứng để gói bánh. Có thể tặng bánh hoặc giao cùng cacao đến sân băng. Mỗi ly cacao tồn kho sẽ tự bán kèm khi khách thanh toán. Muốn giao quà hãy nấu và giao trước khi thực khách thanh toán. Nhấn P rồi chọn Sân băng cũng mở được xưởng.
+- Bộ sưu tập ghi nhận lần bán đầu tiên của từng món Noel. Bán đủ tám món để nhận 2.800 xu. Các hoạt động mùa đông vẫn chơi được qua tháng 12.
 - Sảnh khởi đầu 11 × 11 ô, mở tối đa 13 × 13 ô, cho đặt tới 9 bàn. Bản 1.2 giữ nguyên tọa độ bàn và nội thất hợp lệ đã lưu từ bản 1.1.
 
 ## Bếp Phố 2.0 · Xưởng 3D
 
-- U mở phòng thay đồ. Chọn bếp chính, phục vụ, bếp phụ hoặc dọn bàn. Thử màu da, tóc, mũ, đồng phục và kính. Kéo nhân vật để xoay. Bấm Lưu trang phục để áp dụng hoặc Esc để hủy. Bộ đồ gắn với vị trí làm việc, kể cả khi đổi người phụ trách.
+- U mở phòng thay đồ. Chọn tên nhân viên. Thử màu da, tóc, mũ, đồng phục và kính. Kéo nhân vật để xoay. Bấm Lưu trang phục để áp dụng hoặc Esc để hủy. Bộ đồ đi theo từng nhân viên dù đổi việc.
 - M mở thực đơn. Nhấn hình có nhãn 3D rồi kéo để xem từng món. Nút Về thực đơn giữ nhóm đang chọn.
 - H ẩn bảng điều khiển để ngắm phố. Cuộn chuột để phóng to, kéo chuột để di chuyển, P đổi toàn cảnh. Nhấn H hoặc Esc để hiện lại giao diện.
 - Bản 2.0 dùng tiếp tiến độ 1.2 trên cùng trình duyệt và địa chỉ. Trình duyệt cần WebGL 2. Người chơi không cần cài Blender.
+
+
+## Bếp Phố 2.1 · Chợ Sớm và đội ngũ
+
+Quán vẫn hoạt động khi mở cửa sổ hoặc chuyển bàn. Nhấn nút tạm dừng để dừng phục vụ. Đơn giao và vườn tính theo thời gian thực.
+
+- Chơi trên cùng địa chỉ trong trình duyệt cũ để tiếp tục quán. Khi nâng cấp, tiền cũ đổi theo tỷ lệ 1 thành 20 xu. Tổng lượt khách, bàn, đồ đạc, món đã học và kho được giữ. Cấp được tính lại từ 6 XP mỗi lượt khách đã phục vụ. Cấp hiển thị có thể giảm.
+- Cấp 2 cần 300 XP. Mỗi cấp tiếp theo cần thêm 150 XP so với cấp trước. Khách cho 6 XP, học hoặc nâng món cho 12, nhận nhiệm vụ ngày cho 20, thành tích cho 50.
+- Mỗi ngày trong game kéo dài 30 khách. Chợ rút 3 mặt hàng phổ thông, 2 chọn lọc, 2 quý hiếm và 1 thượng hạng từ 32 nguyên liệu. Mở lại quán vẫn giữ nguyên phiên. Bấm trực tiếp quầy sọc xanh hoặc phím C. Mục gợi ý xuất hiện khi có công thức mới phù hợp với kho và phiên chợ.
+- Mở M, tìm tên không dấu hoặc lọc theo trạng thái. Tới chợ từ một món để xem phần thiếu. Nếu tất cả đều đang bán, mua gộp rồi về học món. Có thể mua từng thứ để dành cho ngày sau. Vườn đổi được 16 nguyên liệu đầu tiên.
+- Bếp khấu trừ 56% giá món và 10 xu cho mỗi nhân viên được phân công trên mỗi lượt khách. Danh tiếng từ 90 cho thêm tiền boa. Kết ngày được thêm 500 xu và 250 xu mỗi cấp thưởng.
+- G hiện ba đề nghị từ khách hàng. Kiểm tra số phần, quãng đường, phí xe, phí bếp và lãi. Nhận đơn trừ hai chi phí ngay. Shipper đến quầy lấy hàng, chạy đi và hoàn thành sau thời gian ghi trên đơn. Mở G thu doanh thu một lần khi đã giao.
+- N mở chân dung đội ngũ. Chọn Chi tiết để đổi tên, phân việc, thuê người, mua bữa ăn hoặc đồng phục cá nhân. Dấu ! báo sức lực dưới 25% hoặc tự nghỉ. Nghỉ ngơi là phân công thủ công, cần đổi lại công việc khi muốn nhân viên trở lại.
+- Bấm Danh tiếng cạnh cấp để nhận 12 thành tích. T mở 6 mục nhiệm vụ. Nhận đủ 5 thưởng cá nhân để mở quà trọn bộ.
