@@ -1,0 +1,37 @@
+# Bếp Phố
+
+Mở Bep-Pho.html trong Chrome hoặc Edge có hỗ trợ WebGL 2. Trò chơi chạy trực tiếp trên máy, không cần tài khoản. Hãy dùng cùng trình duyệt và giữ nguyên đường dẫn để tiếp tục chơi. Bản mở từ file và bản chạy trên localhost có vùng lưu riêng.
+
+## Ngày đầu
+
+Quán bắt đầu với ba bàn, một đầu bếp và một phục vụ. Khách tự đến, gọi món, trả tiền rồi ra về. Bạn điều hành quán bằng thanh công cụ dưới màn hình.
+
+- **Nhân viên** cho phép thuê người, phân công và cho ăn. Lao công giúp phục vụ tập trung giao món. Nhân viên cạn sức tự nghỉ cho đến khi phục hồi 60%.
+- **Thực đơn** cho phép bật, tắt món và dùng nguyên liệu để học món hoặc nâng cấp. Khách đang ngồi giữ đơn cũ.
+- **Bố trí** cho phép dời bàn, mua bộ bàn ghế và mua hoặc bán nội thất. Chọn ô xanh để đặt. Giữ trống lối vào ghế và một cạnh bàn cho nhân viên. Chạm thẳng vào bàn để xem trạng thái và dời nhanh.
+- **Vườn** cho phép gieo hạt và đổi thu hoạch lấy nguyên liệu. Cây lớn theo đồng hồ thực, kể cả lúc đóng trình duyệt.
+- **Nâng cấp** cho phép tăng tốc bếp, tăng thu nhập, mở rộng sảnh và đổi sàn, tường. Sửa sảnh đón lượt khách mới.
+- **Ngôi sao** hiển thị danh tiếng và thưởng thành tích. Giao món trong 16 giây giúp tăng danh tiếng. Từ 90 điểm trở lên, khách thưởng thêm tiền.
+- **1×** chuyển tốc độ giữa 1×, 2× và 3×. Kéo để di chuyển góc nhìn. Dùng con lăn hoặc dấu cộng và trừ để thu phóng. Nút ngôi nhà đưa camera về giữa.
+
+Tiền, cấp, lượt phục vụ, nhân sự, kho, vườn và bố trí được lưu tại trình duyệt. Khi mở lại quán, khách bắt đầu lượt mới. Xóa dữ liệu trình duyệt sẽ xóa tiến độ. Đây là bản một người chơi. Chuyến thăm bạn bè và đồng bộ tài khoản trực tuyến chưa được tích hợp.
+
+## Khu phố và các phím tắt trên PC
+
+- P mở toàn cảnh phố. Bấm nút Dạo phố để chọn điểm đến. Home đưa góc nhìn về giữa. Kéo chuột, cuộn hoặc dùng bốn phím mũi tên.
+- M mở sổ thực đơn. Có 24 món trong 4 nhóm và một thẻ Noel lọc riêng 8 món mùa đông. Học hoặc nâng cấp tiêu hao nguyên liệu một lần. Các lượt bán sau đó không trừ kho. Bấm Mua phần thiếu để tới chợ và xem giá, sau khi mua quay lại bấm Học món hoặc Nâng cấp.
+- C tới Chợ Sớm. Mỗi ngày có một nguyên liệu ưu đãi. Ghé Vườn Hoa hoặc Sữa Tươi để giúp việc và đổi nguyên liệu với hàng xóm mô phỏng.
+- G mở trạm giao hàng. Chọn chuyến, trả vốn, chờ hết giờ và quay về nhận tiền. Có thể tắt game trong lúc chờ.
+- T mở việc hằng ngày. Ngày thực làm mới lúc 0 giờ Việt Nam, khác ngày trong game tính theo 6 lượt khách.
+- K xem phiếu bếp. Bấm Chi tiết và chọn Ưu tiên cho lượt nấu hoặc giao kế tiếp. Hai đầu bếp xử lý hai đơn song song. N mở nhân viên, B mở bố trí, V mở vườn.
+- R hoặc bấm thẻ ngày để xem doanh thu tại quán và món bán chạy từ khi cập nhật bản này. Các phím 1, 2, 3 điều chỉnh tốc độ.
+- Trong toàn cảnh bấm Mời khách hoặc chọn trong Dạo phố. Người được mời đợi ở cửa khi đầy bàn. Họ dùng bữa xong bạn nhận thêm 30 xu.
+
+## 1.2 · Noel ở New York
+
+- Nhấn F hoặc bấm nút Noel màu đỏ để mở lễ hội. Nhạc hộp nhạc Deck the Halls phát sau lần nhấp hoặc nhấn phím đầu tiên nếu loa đang bật. Trong Phố đèn, có thể tắt riêng nhạc nền và tuyết.
+- Mở quà mỗi ngày theo giờ Việt Nam. Dùng M → Noel, chọn món và mua đủ nguyên liệu rồi học món. Bán một món Noel được một sao. Giao nhanh ba lượt liên tiếp trong dưới 16 giây mỗi lượt cũng được một sao.
+- Treo châu tăng giá bán món lễ hội. Đắp người tuyết giúp tăng danh tiếng sau mỗi sáu khách. Bữa tiệc cho phép nhận đơn ba suất, mở giờ vàng, tăng tốc bếp hoặc hồi sức cả đội. Đơn lấy một món đang bán, hãy giữ món đó trong thực đơn đến khi hoàn tất.
+- Xưởng quà dùng bột mì và trứng để gói bánh. Có thể tặng bánh hoặc giao cùng cacao đến sân băng. Mỗi ly cacao tồn kho sẽ tự bán kèm khi khách thanh toán. Muốn giao quà hãy nấu và giao trước khi đóng cửa sổ. Nhấn P rồi chọn Sân băng cũng mở được xưởng.
+- Bộ sưu tập ghi nhận lần bán đầu tiên của từng món Noel. Bán đủ tám món để nhận 280 xu. Các hoạt động mùa đông vẫn chơi được qua tháng 12.
+- Sảnh khởi đầu 11 × 11 ô, mở tối đa 13 × 13 ô, cho đặt tới 9 bàn. Bản 1.2 giữ nguyên tọa độ bàn và nội thất hợp lệ đã lưu từ bản 1.1.
